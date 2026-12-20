@@ -1,0 +1,13 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'com.fryenet.vpmusic'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'com.fryenet.vpmusic'
+        minSdk 28
+        targetSdk 35
+        versionCode 222
+        versionName '1.0'
+    }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_1_8; targetCompatibility JavaVersion.VERSION_1_8 }
+}
