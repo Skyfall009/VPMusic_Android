@@ -6,6 +6,13 @@
 
 VPMusic plays local music on Android 9 and newer. Pick a folder, include nested albums if you like, and tap a song. Your music stays on your phone. The app requests no internet permission.
 
+## Screenshots
+
+<p align="center">
+  <img src="screenshots/Screenshots_2.png" width="42%" alt="Android player with playback controls and the song list">
+  <img src="screenshots/Screenshots_1.png" width="42%" alt="Android player with the five band equalizer open">
+</p>
+
 ## Get started
 
 1. Download the APK above and open it in Files. Follow the Android installation prompts.
